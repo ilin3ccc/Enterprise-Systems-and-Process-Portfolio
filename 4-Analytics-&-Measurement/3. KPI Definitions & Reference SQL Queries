@@ -1,22 +1,19 @@
 # KPI Definitions & Business-Oriented SQL Queries — ICU Early Warning System (EWS)
 
-**Phase:** 4 — Measure Success  
-**Purpose:** Define the core operational KPIs used to verify whether the Future-State ICU Early Warning System reduces ingestion delays, improves alert latency and triage accuracy, and enforces workflow governance—paired with illustrative reference SQL queries aligned to the updated Entity-Relationship Diagram (ERD).
+**Phase:** 4 — Measure Success
 
----
+**Purpose:** Define the core operational KPIs used to verify whether the Future-State ICU Early Warning System reduces ingestion delays, improves alert latency and triage accuracy, and enforces workflow governance—paired with illustrative reference SQL queries aligned to the updated Entity-Relationship Diagram (ERD).
 
 ## 1. KPI Definitions
 
 | # | KPI Name | Category | Business Purpose | Formula / Calculation Logic | Target / Benchmark | Linked Rules & Entities |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | **Vitals Ingestion Completeness Rate** | Data / Ingestion | Confirms incoming vital sign records are complete and valid for scoring rather than blocked or flagged for missing/corrupted data. | `(COUNT(*) FILTER (WHERE validation_status = 'Valid') / NULLIF(COUNT(*), 0)) * 100` | High completeness (e.g., `>= 98%`) | `REQ-BR-002`, `REQ-MH-001–002` · `Vital Sign` |
+| **1** | **Vitals Ingestion Completeness Rate** | Data / Ingestion | Confirms incoming vital sign records are complete and valid for scoring rather than blocked or flagged for missing or corrupted data. | `(COUNT(*) FILTER (WHERE validation_status = 'Valid') / NULLIF(COUNT(*), 0)) * 100` | High completeness (e.g., `>= 98%`) | `REQ-BR-002`, `REQ-MH-001–002` · `Vital Sign` |
 | **2** | **Manual Entry Lag** | Data / Ingestion | Measures timing delay between bedside vital measurement and manual nurse recording before EWS scoring. | Average elapsed time between `measured_at` and `recorded_at` for `source_type = 'Manual'` | Low lag (e.g., `<= 15 min`) | `REQ-BR-001–002`, `REQ-MH-001` · `Vital Sign` |
 | **3** | **Alert Dashboard Latency** | Alert Latency / Delivery | Measures speed from alert generation to dashboard delivery against the 5-second dashboard update target. | Average elapsed time from `triggered_at` to `dashboard_delivered_at`, plus `%` delivered within `<= 5 seconds` | `<= 5 seconds` dashboard update target | `REQ-NFR-001`, `REQ-BR-004–005` · `Alert` |
 | **4** | **Clinician Validation Rate** | Alert Quality / Triage | Tracks whether triggered alerts receive formal clinician validation rather than stalling in triage. | `(COUNT(DISTINCT assessment_id) FILTER (WHERE validated_at IS NOT NULL) / NULLIF(COUNT(DISTINCT alert_id), 0)) * 100` | High validation coverage | `REQ-BR-006`, `REQ-MH-006` · `Alert`, `Clinician Assessment` |
 | **5** | **False Alarm Rate** | Alert Quality / Triage | Measures how often assessed alerts are classified as false rather than true deterioration, indicating signal quality. | `(COUNT(DISTINCT assessment_id) FILTER (WHERE alert_validity = 'False') / NULLIF(COUNT(DISTINCT assessment_id), 0)) * 100` | Low false-alarm noise | `REQ-BR-003–004`, `REQ-MH-004` · `Clinician Assessment` |
 | **6** | **Workflow Documentation Completeness** | Governance / Closure | Verifies that closed workflows have completed required validation, intervention, and escalation records prior to closure. | `(COUNT(*) FILTER (WHERE complete_trail = TRUE) / NULLIF(COUNT(*), 0)) * 100` across closed workflows | `100%` governance compliance | `REQ-BR-008–010`, `REQ-MH-007–010` · `Alert`, `Clinician Assessment`, `Intervention`, `Escalation Record` |
-
----
 
 ## 2. Reference SQL Queries
 
@@ -133,8 +130,6 @@ SELECT
     ) AS documentation_completeness_pct
 FROM closed_workflow_audit;
 ```
-
----
 
 ## 3. Schema & Business Logic Assumptions
 
