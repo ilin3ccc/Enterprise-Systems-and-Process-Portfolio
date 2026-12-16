@@ -1,6 +1,3 @@
-Here is the clean, copy-pasteable Markdown version ready for GitHub, with the KPI definitions front and center and the reference SQL queries and assumptions below.
-
-```markdown
 # KPI Definitions & Business-Oriented SQL Queries — ICU Early Warning System (EWS)
 
 **Phase:** 4 — Measure Success  
@@ -140,5 +137,3 @@ FROM closed_workflow_audit;
 * **Status & Validity Values:** Assumes `validation_status = 'Valid'` denotes vitals cleared for EWS scoring, `alert_validity = 'False'` denotes an alert determined not to represent true clinical deterioration, and `workflow_closed = TRUE` identifies formally closed workflows[cite: 5, 7, 8, 11].
 * **False Alert vs. Intervention Trail:** Query 4 treats an alert assessed as `'False'` as not requiring an `Intervention` record before closure, while requiring validation, escalation logging, and closure timestamps across all closed workflows[cite: 5, 7, 8, 11].
 * **Null & Division Guardrails:** Uses `NULLIF(..., 0)` to prevent division-by-zero errors and filters out missing delivery timestamps when calculating latency so incomplete test or edge records do not skew averages.
-
-```
