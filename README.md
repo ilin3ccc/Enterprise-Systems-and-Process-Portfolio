@@ -25,7 +25,7 @@ End-to-end Business Systems Analysis portfolio redesigning ICU deterioration det
   - [Sprint Board](<./3-Delivery-Planning/4.4-jira-sprint-board.png>)
 
 ## Phase 4: Measure Success
-- [ERD](./phase-4/erd.jpeg)
-- [Data Flow Diagram](./phase-4/data-flow-diagram.jpeg)
-- [KPI Definitions & SQL Queries](./phase-4/kpi-sql.md)
-- [Dashboard Wireframe & Layout Spec](./phase-4/dashboard-wireframe.md)
+- [ERD](<./4-Analytics-&-Measurement/1. Entity-Relationship Diagram (ERD).jpeg>)
+- [Data Flow Diagram](<./4-Analytics-&-Measurement/2. Data Flow Diagram.jpeg>)
+- [KPI Definitions & SQL Queries](<./4-Analytics-&-Measurement/3. KPI-Definitions-&-Reference-SQL-Queries.md>)
+- [Dashboard Wireframe & Layout Spec](<./4-Analytics-&-Measurement/4. Wireframe-&-Layout-Spec.md>)
