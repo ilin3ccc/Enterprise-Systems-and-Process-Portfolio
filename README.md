@@ -4,8 +4,8 @@ End-to-end Business Systems Analysis portfolio redesigning ICU deterioration det
 
 ## Phase 1: Understand the Business
 - [Current-State Swimlane](<./1-Business-Analysis/1. Current-State SWIMLANE.png>)
-- [Current-State BPMN](./phase-1/current-state-bpmn.png)
-- [Bottleneck Analysis](./phase-1/bottleneck-analysis.md)
+- [Current-State BPMN](<./1-Business-Analysis/2. Current-State BPMN.png>)
+- [Bottleneck Analysis](<./1-Business-Analysis/3. Current-State BOTTLENECK ANALYSIS.md>)
 
 ## Phase 2: Design the Solution
 - [Future-State Swimlane](./phase-2/future-state-swimlane.png)
