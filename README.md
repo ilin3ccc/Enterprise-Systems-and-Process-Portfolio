@@ -8,11 +8,11 @@ End-to-end Business Systems Analysis portfolio redesigning ICU deterioration det
 - [Bottleneck Analysis](<./1-Business-Analysis/3. Current-State BOTTLENECK ANALYSIS.md>)
 
 ## Phase 2: Design the Solution
-- [Future-State Swimlane](./phase-2/future-state-swimlane.png)
-- [Future-State BPMN](./phase-2/future-state-bpmn.png)
-- [Solution Architecture](./phase-2/future-state-solution.md)
-- [BRD](./phase-2/brd.md)
-- [FSD](./phase-2/fsd.md)
+- [Future-State Swimlane](<./2-Solution-Design/1. Future-State SWIMLANE.png>)
+- [Future-State BPMN](<./2-Solution-Design/2. Future-State BPMN.png>)
+- [Solution Architecture](<./2-Solution-Design/3. Future-State SOLUTION.md>)
+- [BRD](<./2-Solution-Design/4. Business-Requirments-Document.md>)
+- [FSD](<./2-Solution-Design/5. Functional-Specification-Document.md>)
 
 ## Phase 3: Prepare Delivery
 - [RTM](./phase-3/rtm.docx)
