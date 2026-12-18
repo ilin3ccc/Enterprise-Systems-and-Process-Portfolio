@@ -1,7 +1,8 @@
-# Data Model (ERD) & Data Flow — ICU Early Warning System (EWS)
+# Phase 4: Measure Success
 
-## Diagrams Included
-- **Entity-Relationship Diagram (ERD):** Core ICU EWS entities (`Patient`, `Vital Sign`, `Early Warning Score (EWS)`, `Alert`, `Clinician Assessment`, `Intervention`, `Escalation Record`), primary/foreign keys, and relationships[cite: 7].
-- **Data Flow Diagram (DFD):** Vitals capture and consolidation in the EMR, EWS scoring and alert enrichment, parallel routing to clinician and ICU coordinator dashboards, and EMR write-back/closure[cite: 7, 10, 13].
+Establishes data models, telemetry flows, KPI definitions, SQL queries, and role-based dashboard layouts to evaluate system performance.
 
-*Note: Full project documentation will be consolidated in the main repository README later.*
+- ERD — Relational schema across core clinical and escalation entities
+- Data Flow Diagram — End-to-end ingestion-to-closure data movement
+- KPI Definitions & SQL Queries — Operational metrics and query logic
+- Dashboard Wireframe & Layout Spec — Clinician triage and Coordinator command views
