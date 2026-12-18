@@ -3,7 +3,7 @@
 End-to-end Business Systems Analysis portfolio redesigning ICU deterioration detection—moving from manual vitals latency and sequential handoffs to unified ingestion, enriched alerts, and parallel routing. Span covers 16+ artifacts across process models, requirements traceability, UAT/Jira delivery, relational schemas, KPI SQL, and UI specs.
 
 ## Phase 1: Understand the Business
-- [Current-State Swimlane](./1-Business-Analysis/1. Current-State SWIMLANE.png)
+- [Current-State Swimlane](<./1-Business-Analysis/1. Current-State SWIMLANE.png>)
 - [Current-State BPMN](./phase-1/current-state-bpmn.png)
 - [Bottleneck Analysis](./phase-1/bottleneck-analysis.md)
 
